@@ -1,6 +1,10 @@
 [🇬🇧 English](README.md) | [🇵🇱 Polski](README.pl.md)
 
-# Supabase Patterns
+![Last updated](https://img.shields.io/badge/Last%20updated-April%202026-blue)
+![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
+![Contributions welcome](https://img.shields.io/badge/Contributions-welcome-brightgreen.svg)
+
+# Supabase Patterns for Auth, RLS, and Multi-Tenant Apps
 
 Production-tested **Supabase patterns** — Auth, Row Level Security, multi-tenant architectures, Edge Functions, and TypeScript integration. Extracted from 20+ real-world projects.
 
@@ -59,6 +63,22 @@ Deno-based Edge Function patterns:
 3. **Type safety** — Auto-generate types, never manual `any`
 4. **Migrations are immutable** — Never edit applied migrations, create new ones
 5. **Edge Functions for secrets** — Keep API keys out of the client
+
+## Contributing
+
+Contributions, corrections, and production-tested Supabase examples are welcome. Open an issue or PR if you want to improve a pattern or add a practical implementation note.
+
+## Related Repositories
+
+- [agent-orchestration-patterns](https://github.com/DariuszCiesielski/agent-orchestration-patterns) — orchestration patterns that pair well with Supabase backends
+- [ai-workflow-automations](https://github.com/DariuszCiesielski/ai-workflow-automations) — AI workflows that often need secure storage and dedup layers
+- [claude-code-kompendium](https://github.com/DariuszCiesielski/claude-code-kompendium) — developer workflows and AI-assisted implementation patterns
+
+## Stay Connected
+
+- **Newsletter**: [AI w Biznesie](https://aiwbiznesie.pl)
+- **LinkedIn**: [Dariusz Ciesielski](https://www.linkedin.com/in/dariuszciesielski/)
+- **More repositories**: [DariuszCiesielski on GitHub](https://github.com/DariuszCiesielski)
 
 ## Language
 
