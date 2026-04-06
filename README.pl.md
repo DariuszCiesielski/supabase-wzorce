@@ -1,5 +1,9 @@
 [🇬🇧 English](README.md) | [🇵🇱 Polski](README.pl.md)
 
+![Last updated](https://img.shields.io/badge/Last%20updated-April%202026-blue)
+![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
+![Contributions welcome](https://img.shields.io/badge/Contributions-welcome-brightgreen.svg)
+
 # Wzorce Supabase
 
 Przetestowane produkcyjnie **wzorce Supabase** — Auth, Row Level Security, architektury multi-tenant, Edge Functions i integracja z TypeScript. Wyciągnięte z ponad 20 projektów produkcyjnych.
@@ -44,6 +48,18 @@ Wzorce Edge Functions (Deno) do webhooków, cronów i proxy.
 3. **Bezpieczeństwo typów** — generuj typy automatycznie, nigdy ręcznie `any`
 4. **Migracje są niezmienne** — nigdy nie edytuj zastosowanych migracji
 5. **Edge Functions na sekrety** — trzymaj klucze API z dala od klienta
+
+## Powiązane repozytoria
+
+- [agent-orchestration-patterns](https://github.com/DariuszCiesielski/agent-orchestration-patterns/blob/main/README.pl.md) — wzorce orkiestracji, które dobrze łączą się z backendami Supabase
+- [ai-workflow-automations](https://github.com/DariuszCiesielski/ai-workflow-automations/blob/main/README.pl.md) — workflow AI, które często potrzebują bezpiecznego storage i warstwy deduplikacji
+- [claude-code-kompendium](https://github.com/DariuszCiesielski/claude-code-kompendium/blob/main/README.pl.md) — workflow developerskie i wzorce wdrażania z AI
+
+## Bądź w kontakcie
+
+- **Newsletter**: [AI w Biznesie](https://aiwbiznesie.pl)
+- **LinkedIn**: [Dariusz Ciesielski](https://www.linkedin.com/in/dariuszciesielski/)
+- **Więcej repozytoriów**: [DariuszCiesielski na GitHub](https://github.com/DariuszCiesielski)
 
 ## Licencja
 
