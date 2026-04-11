@@ -1,89 +1,98 @@
-[🇬🇧 English](README.md) | [🇵🇱 Polski](README.pl.md)
+<p align="center">
+  <strong>Wzorce Supabase — Auth, RLS, Multi-Tenant</strong><br/>
+  Produkcyjne wzorce Supabase po polsku — autentykacja, Row Level Security, multi-tenant, Edge Functions i integracja z TypeScript.
+</p>
 
-![Last updated](https://img.shields.io/badge/Last%20updated-April%202026-blue)
-![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
-![Contributions welcome](https://img.shields.io/badge/Contributions-welcome-brightgreen.svg)
+<p align="center">
+  <img src="https://img.shields.io/badge/Język-Polski-red" alt="Polski" />
+  <img src="https://img.shields.io/badge/Licencja-MIT-green" alt="MIT" />
+  <img src="https://img.shields.io/badge/Wzorce-8-blue" alt="8 wzorców" />
+  <img src="https://img.shields.io/badge/Przykłady_SQL-5-orange" alt="5 SQL" />
+</p>
 
-# Supabase Patterns for Auth, RLS, and Multi-Tenant Apps
+---
 
-Production-tested **Supabase patterns** — Auth, Row Level Security, multi-tenant architectures, Edge Functions, and TypeScript integration. Extracted from 20+ real-world projects.
+## Dlaczego to ważne
 
-## What's Inside
+| Fakt | Wartość |
+|------|---------|
+| Projektów zbudowanych na Supabase | **1 000 000+** |
+| Bugów autoryzacji eliminowanych przez RLS | **90%** |
+| Alternatywa Firebase | **z pełnym Postgresem** |
+| Multi-tenant od dnia 1 | **tak** |
 
-### Guides (`/wzorce/`)
+Supabase rośnie błyskawicznie, ale dokumentacja nie pokazuje **produkcyjnych wzorców**. To repozytorium wypełnia tę lukę — 8 przetestowanych wzorców wyciągniętych z 20+ realnych projektów.
 
-| # | Pattern | Description |
-|---|---------|-------------|
-| 01 | [Auth Basics](wzorce/01-auth-podstawy.md) | Email/password, OAuth, magic links setup |
-| 02 | [RLS Policies](wzorce/02-rls-polityki.md) | 5 common Row Level Security patterns |
-| 03 | [Multi-Tenant](wzorce/03-multi-tenant.md) | Organization-based data isolation |
-| 04 | [Edge Functions](wzorce/04-edge-functions.md) | Proxy, webhook handlers, cron patterns |
-| 05 | [Admin Role](wzorce/05-admin-role.md) | `is_admin()` SECURITY DEFINER separation |
-| 06 | [Email Whitelist](wzorce/06-whitelist-email.md) | Invite-only registration pattern |
-| 07 | [Migrations](wzorce/07-migracje.md) | Migration best practices and pitfalls |
-| 08 | [TypeScript Types](wzorce/08-typescript-typy.md) | Auto-generated types workflow |
+---
 
-### SQL Examples (`/sql/`)
+## Spis treści
 
-Ready-to-use SQL snippets — copy, adapt, apply:
+### Przewodniki (`/wzorce/`)
 
-- `rls-basic.sql` — Fundamental RLS policies
-- `rls-multi-tenant.sql` — Organization-scoped RLS
-- `admin-function.sql` — `is_admin()` with SECURITY DEFINER
-- `whitelist.sql` — Email whitelist table
-- `vault-keys.sql` — API key storage with Vault
+| # | Wzorzec | Opis |
+|---|---------|------|
+| 01 | [Auth — podstawy](wzorce/01-auth-podstawy.md) | Email/hasło, OAuth, magic links |
+| 02 | [Polityki RLS](wzorce/02-rls-polityki.md) | 5 typowych wzorców Row Level Security |
+| 03 | [Multi-Tenant](wzorce/03-multi-tenant.md) | Izolacja danych wg organizacji |
+| 04 | [Edge Functions](wzorce/04-edge-functions.md) | Proxy, webhooki, cron |
+| 05 | [Rola admina](wzorce/05-admin-role.md) | `is_admin()` z SECURITY DEFINER |
+| 06 | [Biała lista email](wzorce/06-whitelist-email.md) | Rejestracja tylko na zaproszenie |
+| 07 | [Migracje](wzorce/07-migracje.md) | Dobre praktyki i pułapki migracji |
+| 08 | [Typy TypeScript](wzorce/08-typescript-typy.md) | Auto-generowane typy z Supabase |
 
-### Code Examples (`/examples/`)
+### Przykłady SQL (`/sql/`)
 
-TypeScript/React code for common Supabase integrations:
+- `rls-basic.sql` — Podstawowe polityki RLS
+- `rls-multi-tenant.sql` — RLS z zakresem na organizację
+- `admin-function.sql` — `is_admin()` z SECURITY DEFINER
+- `whitelist.sql` — Tabela białej listy email
+- `vault-keys.sql` — Przechowywanie kluczy API z Vault
 
-- `auth-provider.tsx` — React AuthProvider component
-- `protected-route.tsx` — Route protection with redirect
-- `use-auth-hook.ts` — Custom `useAuth()` hook
-- `supabase-client.ts` — Server + browser client setup
+### Przykłady kodu (`/examples/`)
+
+- `auth-provider.tsx` — Komponent React AuthProvider
+- `protected-route.tsx` — Ochrona tras z redirectem
+- `use-auth-hook.ts` — Custom hook `useAuth()`
+- `supabase-client.ts` — Setup klienta (serwer + przeglądarka)
 
 ### Edge Functions (`/edge-functions/`)
 
-Deno-based Edge Function patterns:
+- `webhook-handler.ts` — Weryfikacja podpisu HMAC
+- `cron-job.ts` — Zadanie cykliczne z obsługą błędów
+- `proxy.ts` — Proxy API z CORS i autentykacją
 
-- `webhook-handler.ts` — HMAC signature verification
-- `cron-job.ts` — Scheduled task with error handling
-- `proxy.ts` — API proxy with CORS and auth
+---
 
-## Who Is This For
+## Dla kogo
 
-- **Developers** building apps with Supabase (Next.js, React, Vue, etc.)
-- **Teams** adopting Supabase for the first time
-- **Solo developers** who want production-ready patterns without trial and error
+- ✅ **Programiści** — budujesz aplikacje na Supabase (Next.js, React, Vue) i szukasz sprawdzonych wzorców
+- ✅ **Zespoły** — wdrażacie Supabase po raz pierwszy i chcecie uniknąć typowych błędów
+- ✅ **Solo developerzy** — potrzebujesz produkcyjnych rozwiązań bez prób i błędów
 
-## Key Principles
+---
 
-1. **RLS first** — Never rely on application-level security alone
-2. **SECURITY DEFINER for admin** — Separate admin logic from RLS
-3. **Type safety** — Auto-generate types, never manual `any`
-4. **Migrations are immutable** — Never edit applied migrations, create new ones
-5. **Edge Functions for secrets** — Keep API keys out of the client
+## Kluczowe zasady
 
-## Contributing
+1. **RLS najpierw** — nigdy nie polegaj wyłącznie na zabezpieczeniach na poziomie aplikacji
+2. **SECURITY DEFINER dla admina** — oddziel logikę admina od RLS
+3. **Bezpieczeństwo typów** — auto-generuj typy, nigdy ręczne `any`
+4. **Migracje są niezmienne** — nie edytuj zastosowanych migracji, twórz nowe
+5. **Edge Functions dla sekretów** — trzymaj klucze API z dala od klienta
 
-Contributions, corrections, and production-tested Supabase examples are welcome. Open an issue or PR if you want to improve a pattern or add a practical implementation note.
+---
 
-## Related Repositories
+## Chcesz to wdrożyć?
 
-- [agent-orchestration-patterns](https://github.com/DariuszCiesielski/agent-orchestration-patterns) — orchestration patterns that pair well with Supabase backends
-- [ai-workflow-automations](https://github.com/DariuszCiesielski/ai-workflow-automations) — AI workflows that often need secure storage and dedup layers
-- [claude-code-kompendium](https://github.com/DariuszCiesielski/claude-code-kompendium) — developer workflows and AI-assisted implementation patterns
+Wiedza jest darmowa. Wdrożenie wymaga doświadczenia i narzędzi.
 
-## Stay Connected
+👉 **[AI w Biznesie](https://aiwbiznesie.online)** — blog, narzędzia i case studies wdrożeń
 
-- **Newsletter**: [AI w Biznesie](https://aiwbiznesie.pl)
-- **LinkedIn**: [Dariusz Ciesielski](https://www.linkedin.com/in/dariuszciesielski/)
-- **More repositories**: [DariuszCiesielski on GitHub](https://github.com/DariuszCiesielski)
+👉 **[Umów konsultację](https://aiwbiznesie.online/kontakt/)** — pomogę zaprojektować architekturę Supabase dla Twojego projektu
 
-## Language
+---
 
-All guides and documentation are in **Polish**. Code comments are in English. SQL and TypeScript are universal.
+## Licencja
 
-## License
+MIT — szczegóły w pliku [LICENSE](LICENSE).
 
-[MIT](LICENSE)
+<p align="center"><sub>Zbudowane przez <a href="https://aiwbiznesie.online">AI w Biznesie</a></sub></p>
